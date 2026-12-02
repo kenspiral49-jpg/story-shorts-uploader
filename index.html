@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Story Shorts Uploader</title>
+<meta name="description" content="A private tool that sends one creator's own finished videos to their TikTok inbox as drafts.">
+<style>
+:root {
+  --bg: #fbfaf7;
+  --text: #1d1d1b;
+  --muted: #5c5b57;
+  --line: #e2dfd8;
+  --link: #0b5cad;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #161615;
+    --text: #ecebe7;
+    --muted: #a8a6a0;
+    --line: #34332f;
+    --link: #7db4ec;
+  }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font: 17px/1.6 Georgia, "Times New Roman", serif;
+}
+.wrap { max-width: 680px; margin: 0 auto; padding: 32px 16px 64px; }
+header { border-bottom: 1px solid var(--line); padding-bottom: 12px; margin-bottom: 28px; }
+header .name { font: 600 15px/1.3 system-ui, -apple-system, "Segoe UI", sans-serif; letter-spacing: .02em; }
+nav { margin-top: 6px; font: 15px/1.4 system-ui, -apple-system, "Segoe UI", sans-serif; }
+nav a { margin-right: 18px; }
+h1 { font-size: 30px; line-height: 1.2; margin: 0 0 8px; }
+h2 { font-size: 20px; margin: 32px 0 6px; }
+p, li { max-width: 62ch; }
+a { color: var(--link); }
+.meta { color: var(--muted); font-size: 15px; margin-top: 0; }
+footer { margin-top: 48px; border-top: 1px solid var(--line); padding-top: 12px; color: var(--muted); font-size: 14px; }
+nav a[aria-current] { font-weight: 600; text-decoration: none; color: var(--text); }
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="name">Story Shorts Uploader</div>
+  <nav><a href="index.html" aria-current="page">Home</a><a href="terms.html">Terms of Service</a><a href="privacy.html">Privacy Policy</a></nav>
+</header>
+
+<h1>Story Shorts Uploader</h1>
+<p class="meta">A tool for one creator's own TikTok account. Last updated: December 1, 2026</p>
+<p>Operated by Ken Luu.</p>
+
+<p>Story Shorts Uploader is a small desktop tool that one creator uses for their own TikTok account.
+They make short animated story videos. When a video is finished, the tool sends it to the creator's
+TikTok inbox as a draft. The creator then opens TikTok, checks the video, writes the caption and taps
+Post themselves. Nothing is published without the creator doing that.</p>
+
+<h2>What it does with TikTok (Login Kit and Content Posting API, upload to inbox)</h2>
+<ul>
+  <li><strong>Login with TikTok:</strong> the creator signs in once, in their own browser, to give the tool access to their account.</li>
+  <li><strong>Upload to inbox (video.upload):</strong> sends a finished video to the creator's TikTok inbox as a draft.</li>
+  <li><strong>Video list (video.list):</strong> reads view, like, comment and share counts for the creator's own videos, so they can see which stories work best.</li>
+  <li><strong>Basic profile (user.info.basic):</strong> shows which account is connected.</li>
+</ul>
+
+<h2>What it does not do</h2>
+<ul>
+  <li>It does not post publicly on its own.</li>
+  <li>It does not like, follow, comment or message anyone.</li>
+  <li>It does not access any account other than the creator's own.</li>
+  <li>It does not sell or share data.</li>
+</ul>
+
+<h2>Contact</h2>
+<p>Questions about this tool: <a href="mailto:kenspiral49@gmail.com">kenspiral49@gmail.com</a></p>
+
+<footer>See the <a href="terms.html">Terms of Service</a> and <a href="privacy.html">Privacy Policy</a>.<br>&copy; 2026 Ken Luu</footer>
+</div>
+</body>
+</html>
